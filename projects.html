@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Preeti Chakravarti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #FAF7F2;
+      --bg-subtle: #F2ECE4;
+      --ink:       #1C1410;
+      --muted:     #8C7B6E;
+      --line:      #E0D8CF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; transition: text-decoration-color .2s; }
+    a:hover { text-decoration-color: var(--muted); }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 48px;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-logo { font-family: 'Lora', serif; font-size: 17px; font-weight: 400; text-decoration: none; color: var(--ink); }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+
+    main { max-width: 720px; margin: 0 auto; padding: 64px 48px 80px; }
+
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 16px;
+    }
+
+    .page-intro {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin-bottom: 52px;
+      max-width: 520px;
+      line-height: 1.8;
+    }
+
+    /* ── PROJECT LIST ── */
+    .project-list { display: flex; flex-direction: column; }
+
+    .project {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .project:first-child { border-top: 1px solid var(--line); }
+
+    .project-name {
+      font-family: 'Lora', serif;
+      font-size: 18px;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+
+    .project-name a {
+      text-decoration: none;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1px;
+      transition: border-color .2s;
+    }
+    .project-name a:hover { border-color: var(--muted); }
+
+    .project-tags {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .project-tag {
+      font-size: 11px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 2px 9px;
+    }
+
+    .project-desc {
+      font-family: 'Lora', serif;
+      font-size: 15px;
+      line-height: 1.85;
+      color: #3D2E24;
+    }
+
+    /* ── PLACEHOLDER NOTE ── */
+    .placeholder-note {
+      margin-top: 48px;
+      padding: 20px 24px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 48px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Preeti Chakravarti</a>
+    <ul class="nav-links">
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="bookshelf.html">Bookshelf</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Projects</h1>
+    <p class="page-intro">A small collection of AI and ML projects — built to learn, to prove a point to myself, and to show how product thinking applies beyond traditional roadmaps.</p>
+
+    <div class="project-list">
+
+      <!-- ── PROJECT 1 ─────────────────────────────────────────────────────
+           To add a project: copy one <div class="project"> block,
+           fill in the name, link, tags, and description.
+           ────────────────────────────────────────────────────────────────── -->
+      <div class="project">
+        <div class="project-name">
+          <a href="#" target="_blank" rel="noopener">Project name goes here ↗</a>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">AI / ML</span>
+          <span class="project-tag">Product</span>
+        </div>
+        <p class="project-desc">
+          A short description of what this project does, why you built it, and what it demonstrates. Keep it honest and plain — one or two sentences is enough.
+        </p>
+      </div>
+
+      <div class="project">
+        <div class="project-name">
+          <a href="#" target="_blank" rel="noopener">Second project name ↗</a>
+        </div>
+        <div class="project-tags">
+          <span class="project-tag">AI / ML</span>
+          <span class="project-tag">Prototype</span>
+        </div>
+        <p class="project-desc">
+          Another project description. What problem were you solving? What did you learn? What would you do differently?
+        </p>
+      </div>
+
+      <!-- Add more projects above this line -->
+
+    </div>
+
+    <div class="placeholder-note">
+      ✦ These are placeholder projects. To update: open <code>projects.html</code>, find the project blocks, and edit the name, link, tags, and description. To add a new one, copy any project block and paste it above the comment line.
+    </div>
+
+  </main>
+
+  <footer>
+    <span>Preeti Chakravarti</span>
+    <a href="mailto:preetichakravarti@gmail.com" style="color:var(--muted);">preetichakravarti@gmail.com</a>
+  </footer>
+
+</body>
+</html>

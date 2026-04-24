@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preeti Chakravarti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #FAF7F2;
+      --bg-subtle: #F2ECE4;
+      --ink:       #1C1410;
+      --muted:     #8C7B6E;
+      --line:      #E0D8CF;
+      --accent:    #8C7B6E;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: var(--line);
+      text-underline-offset: 3px;
+      transition: text-decoration-color .2s;
+    }
+    a:hover { text-decoration-color: var(--muted); }
+
+    /* ── NAV ── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 48px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-logo {
+      font-family: 'Lora', serif;
+      font-size: 17px;
+      font-weight: 400;
+      letter-spacing: .01em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: .04em;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* ── MAIN ── */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 48px 80px;
+    }
+
+    /* ── INTRO BLOCK ── */
+    .intro {
+      display: flex;
+      gap: 36px;
+      align-items: flex-start;
+      margin-bottom: 48px;
+    }
+
+    .photo-placeholder {
+      flex-shrink: 0;
+      width: 130px;
+      height: 156px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+      /* ── SWAP PHOTO: replace this element with <img src="your-photo.jpg" ...> ── */
+    }
+
+    .intro-text h1 {
+      font-family: 'Lora', serif;
+      font-size: 26px;
+      font-weight: 400;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+
+    .intro-text p {
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: #3D2E24;
+      margin-bottom: 14px;
+    }
+
+    /* ── BIO PARAGRAPHS ── */
+    .bio {
+      margin-bottom: 48px;
+    }
+
+    .bio p {
+      font-family: 'Lora', serif;
+      font-size: 16px;
+      line-height: 1.9;
+      color: #3D2E24;
+      margin-bottom: 20px;
+    }
+
+    .bio p:last-child { margin-bottom: 0; }
+
+    /* ── META ROW ── */
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 48px;
+    }
+
+    /* ── CONTACT ── */
+    .contact {
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 0;
+    }
+
+    .contact-label {
+      width: 100%;
+      margin-bottom: 10px;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: var(--muted);
+      margin-right: 20px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--line);
+    }
+    .contact a:hover { color: var(--ink); text-decoration-color: var(--muted); }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 48px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Preeti Chakravarti</a>
+    <ul class="nav-links">
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="bookshelf.html">Bookshelf</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <div class="intro">
+      <!-- ── PHOTO ──────────────────────────────────────────────────────────
+           When you have a photo, replace the div below with:
+           <img src="photo.jpg" alt="Preeti Chakravarti"
+                style="width:130px;height:156px;object-fit:cover;border-radius:3px;border:1px solid var(--line);flex-shrink:0;" />
+           ─────────────────────────────────────────────────────────────── -->
+      <div class="photo-placeholder">your<br>photo<br>here</div>
+
+      <div class="intro-text">
+        <h1>Preeti Chakravarti</h1>
+        <p>Senior Product Manager working at the intersection of technology and business. Curious by nature, deliberate by practice.</p>
+      </div>
+    </div>
+
+    <div class="bio">
+      <!-- ── BIO ───────────────────────────────────────────────────────────
+           This is placeholder text. Edit these paragraphs to tell your story.
+           Write in your own voice — honest and simple works best.
+           ─────────────────────────────────────────────────────────────── -->
+      <p>I've spent the last several years building products at the intersection of technology and business — thinking hard about what people actually need, how systems behave, and what it takes to ship things that work. I'm currently exploring AI and machine learning seriously, building small projects and learning by doing.</p>
+
+      <p>I'm open to new opportunities where product thinking meets emerging technology. If you're working on something interesting in that space, I'd love to hear about it.</p>
+
+      <p>Outside of work: I read a lot — fiction, non-fiction, anything that teaches me something or makes me see differently. I make filter coffee with more care than it strictly deserves. I listen to Carnatic classical music. I ask questions that tend to go sideways in the best possible way.</p>
+    </div>
+
+    <div class="meta">
+      Toronto, Canada
+    </div>
+
+    <div class="contact">
+      <span class="contact-label">Get in touch</span>
+      <a href="mailto:preetichakravarti@gmail.com">preetichakravarti@gmail.com</a>
+      <a href="https://www.linkedin.com/in/preetichakravarti/" target="_blank" rel="noopener">LinkedIn</a>
+      <!-- ── CV: uncomment and add your file when ready ──
+      <a href="preeti-chakravarti-cv.pdf" target="_blank">Download CV</a>
+      ─────────────────────────────────────────────────── -->
+    </div>
+
+  </main>
+
+  <footer>
+    <span>Preeti Chakravarti</span>
+    <span>Toronto, Canada</span>
+  </footer>
+
+</body>
+</html>

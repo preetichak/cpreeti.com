@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookshelf — Preeti Chakravarti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #FAF7F2;
+      --bg-subtle: #F2ECE4;
+      --ink:       #1C1410;
+      --muted:     #8C7B6E;
+      --line:      #E0D8CF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+    a:hover { text-decoration-color: var(--muted); }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 48px;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-logo { font-family: 'Lora', serif; font-size: 17px; font-weight: 400; text-decoration: none; color: var(--ink); }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+
+    main { max-width: 720px; margin: 0 auto; padding: 64px 48px 80px; }
+
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 16px;
+    }
+
+    .page-intro {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin-bottom: 56px;
+      max-width: 480px;
+      line-height: 1.8;
+    }
+
+    /* ── SHELF SECTION ── */
+    .shelf { margin-bottom: 52px; }
+
+    .shelf-label {
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* ── BOOK ITEM ── */
+    .book {
+      display: flex;
+      gap: 20px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: flex-start;
+    }
+    .book:last-child { border-bottom: none; }
+
+    .book-spine {
+      /* Coloured spine — gives the shelf a visual rhythm */
+      width: 6px;
+      flex-shrink: 0;
+      align-self: stretch;
+      min-height: 52px;
+      border-radius: 2px;
+      /* ── colour is set inline per book ── */
+    }
+
+    .book-info { flex: 1; }
+
+    .book-title {
+      font-family: 'Lora', serif;
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 3px;
+      line-height: 1.3;
+    }
+
+    .book-author {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .book-note {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 14px;
+      color: #6B5D52;
+      line-height: 1.65;
+    }
+
+    .placeholder-note {
+      margin-top: 48px;
+      padding: 20px 24px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 48px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Preeti Chakravarti</a>
+    <ul class="nav-links">
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="bookshelf.html" class="active">Bookshelf</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Bookshelf</h1>
+    <p class="page-intro">Books I'm reading, have read, and mean to get to. An honest record, not a curated list.</p>
+
+    <!-- ── CURRENTLY READING ─────────────────────────────────────────────
+         To add a book: copy one <div class="book"> block.
+         Change the spine colour (any CSS colour works).
+         Fill in title, author, and optionally a short note.
+         ────────────────────────────────────────────────────────────────── -->
+    <div class="shelf">
+      <div class="shelf-label">Currently reading</div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #7B4F2E;"></div>
+        <div class="book-info">
+          <div class="book-title">Book title goes here</div>
+          <div class="book-author">Author Name</div>
+          <div class="book-note">An optional line or two about why you picked it up, or what you think so far.</div>
+        </div>
+      </div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #3D6B5E;"></div>
+        <div class="book-info">
+          <div class="book-title">Another book title</div>
+          <div class="book-author">Author Name</div>
+          <div class="book-note">A short note is optional — leave the div empty or remove it if you prefer.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── READ ── -->
+    <div class="shelf">
+      <div class="shelf-label">Read</div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #4A3A6B;"></div>
+        <div class="book-info">
+          <div class="book-title">Book title</div>
+          <div class="book-author">Author Name</div>
+          <div class="book-note">What stayed with you? One sentence is enough.</div>
+        </div>
+      </div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #1C3A5E;"></div>
+        <div class="book-info">
+          <div class="book-title">Another read</div>
+          <div class="book-author">Author Name</div>
+        </div>
+      </div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #5C4033;"></div>
+        <div class="book-info">
+          <div class="book-title">And another</div>
+          <div class="book-author">Author Name</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ── TO BE READ ── -->
+    <div class="shelf">
+      <div class="shelf-label">To be read</div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #C4A882;"></div>
+        <div class="book-info">
+          <div class="book-title">Book on the pile</div>
+          <div class="book-author">Author Name</div>
+        </div>
+      </div>
+
+      <div class="book">
+        <div class="book-spine" style="background: #A8B8A0;"></div>
+        <div class="book-info">
+          <div class="book-title">Another in the queue</div>
+          <div class="book-author">Author Name</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="placeholder-note">
+      ✦ To update this page: open <code>bookshelf.html</code> and edit the book blocks in each shelf section (Currently reading / Read / To be read). Copy any book block to add a new one. Change the <code>background</code> colour on the spine to any colour you like.
+    </div>
+
+  </main>
+
+  <footer>
+    <span>Preeti Chakravarti</span>
+    <a href="mailto:preetichakravarti@gmail.com" style="color:var(--muted);">preetichakravarti@gmail.com</a>
+  </footer>
+
+</body>
+</html>
