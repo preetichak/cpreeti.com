@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Preeti Chakravarti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #FAF7F2;
+      --bg-subtle: #F2ECE4;
+      --ink:       #1C1410;
+      --muted:     #5C4D42;
+      --line:      #E0D8CF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; transition: text-decoration-color .2s; }
+    a:hover { text-decoration-color: var(--muted); }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 48px;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-logo { font-family: 'Lora', serif; font-size: 17px; font-weight: 400; text-decoration: none; color: var(--ink); }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+
+    .resume-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 32px 48px 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .resume-header h1 {
+      font-family: 'Lora', serif;
+      font-size: 24px;
+      font-weight: 400;
+    }
+
+    .download-btn {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      padding: 8px 18px;
+      border-radius: 3px;
+      transition: border-color .2s, background .2s;
+      letter-spacing: .02em;
+    }
+    .download-btn:hover {
+      border-color: var(--muted);
+      background: var(--bg-subtle);
+      text-decoration: none;
+    }
+
+    .pdf-wrapper {
+      flex: 1;
+      padding: 0;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: calc(100vh - 140px);
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Preeti Chakravarti</a>
+    <ul class="nav-links">
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="bookshelf.html">Bookshelf</a></li>
+      <li><a href="resume.html" class="active">Resume</a></li>
+    </ul>
+  </nav>
+
+  <div class="resume-header">
+    <h1>Resume</h1>
+    <a class="download-btn" href="resume.pdf" download>Download PDF ↓</a>
+  </div>
+
+  <div class="pdf-wrapper">
+    <iframe src="resume.pdf" title="Preeti Chakravarti Resume"></iframe>
+  </div>
+
+</body>
+</html>
