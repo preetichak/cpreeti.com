@@ -12,7 +12,7 @@
       --bg:        #FAF7F2;
       --bg-subtle: #F2ECE4;
       --ink:       #1C1410;
-      --muted:     #8C7B6E;
+      --muted:     #5C4D42;
       --line:      #E0D8CF;
       --accent:    #8C7B6E;
     }
@@ -72,52 +72,62 @@
     }
     .nav-links a:hover { color: var(--ink); }
 
-    /* ── MAIN ── */
+    /* ── MAIN LAYOUT ── */
     main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 64px 48px 80px;
+      display: flex;
+      min-height: calc(100vh - 73px);
     }
 
-    /* ── INTRO BLOCK ── */
-    .intro {
-      display: flex;
-      gap: 36px;
-      align-items: flex-start;
-      margin-bottom: 48px;
+    /* ── LEFT: PHOTO COLUMN ── */
+    .photo-col {
+      width: 38%;
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: calc(100vh - 73px);
+      overflow: hidden;
     }
 
     .photo-placeholder {
-      flex-shrink: 0;
-      width: 130px;
-      height: 156px;
+      width: 100%;
+      height: 100%;
       background: var(--bg-subtle);
-      border: 1px solid var(--line);
-      border-radius: 3px;
+      border-right: 1px solid var(--line);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 12px;
-      color: var(--muted);
+      font-size: 13px;
+      color: var(--accent);
       text-align: center;
-      line-height: 1.5;
-      /* ── SWAP PHOTO: replace this element with <img src="your-photo.jpg" ...> ── */
+      line-height: 1.6;
+      /* ── SWAP PHOTO: replace this element with:
+         <img src="photo.jpg" alt="Preeti Chakravarti"
+              style="width:100%;height:100%;object-fit:cover;" />
+         ── */
     }
 
-    .intro-text h1 {
+    /* ── RIGHT: CONTENT COLUMN ── */
+    .content-col {
+      flex: 1;
+      padding: 64px 72px 80px 64px;
+      max-width: 680px;
+    }
+
+    /* ── NAME + TAGLINE ── */
+    .content-col h1 {
       font-family: 'Lora', serif;
-      font-size: 26px;
+      font-size: 32px;
       font-weight: 400;
-      line-height: 1.25;
-      margin-bottom: 16px;
+      line-height: 1.2;
+      margin-bottom: 12px;
       color: var(--ink);
     }
 
-    .intro-text p {
-      font-size: 15.5px;
-      line-height: 1.85;
-      color: #3D2E24;
-      margin-bottom: 14px;
+    .tagline {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 40px;
+      line-height: 1.6;
     }
 
     /* ── BIO PARAGRAPHS ── */
@@ -147,7 +157,7 @@
       padding-top: 32px;
       border-top: 1px solid var(--line);
       font-size: 14px;
-      color: var(--muted);
+      color: var(--ink);
       display: flex;
       flex-wrap: wrap;
       gap: 4px 0;
@@ -159,27 +169,18 @@
       font-size: 12px;
       letter-spacing: .08em;
       text-transform: uppercase;
-      color: var(--muted);
+      color: var(--ink);
+      font-weight: 500;
     }
 
     .contact a {
-      color: var(--muted);
+      color: var(--ink);
       margin-right: 20px;
       text-decoration: underline;
       text-underline-offset: 3px;
       text-decoration-color: var(--line);
     }
     .contact a:hover { color: var(--ink); text-decoration-color: var(--muted); }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 24px 48px;
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-    }
   </style>
 </head>
 <body>
@@ -194,51 +195,49 @@
 
   <main>
 
-    <div class="intro">
-      <!-- ── PHOTO ──────────────────────────────────────────────────────────
-           When you have a photo, replace the div below with:
+    <!-- ── LEFT: PHOTO ── -->
+    <div class="photo-col">
+      <!-- ── SWAP PHOTO: replace the div below with:
            <img src="photo.jpg" alt="Preeti Chakravarti"
-                style="width:130px;height:156px;object-fit:cover;border-radius:3px;border:1px solid var(--line);flex-shrink:0;" />
-           ─────────────────────────────────────────────────────────────── -->
+                style="width:100%;height:100%;object-fit:cover;" />
+           ── -->
       <div class="photo-placeholder">your<br>photo<br>here</div>
+    </div>
 
-      <div class="intro-text">
-        <h1>Preeti Chakravarti</h1>
-        <p>Senior Product Manager working at the intersection of technology and business. Curious by nature, deliberate by practice.</p>
+    <!-- ── RIGHT: CONTENT ── -->
+    <div class="content-col">
+
+      <h1>Preeti Chakravarti</h1>
+      <p class="tagline">Senior Product Manager working at the intersection of technology and business. Curious by nature, deliberate by practice.</p>
+
+      <div class="bio">
+        <!-- ── BIO ───────────────────────────────────────────────────────────
+             This is placeholder text. Edit these paragraphs to tell your story.
+             Write in your own voice — honest and simple works best.
+             ─────────────────────────────────────────────────────────────── -->
+        <p>I've spent the last several years building products at the intersection of technology and business — thinking hard about what people actually need, how systems behave, and what it takes to ship things that work. I'm currently exploring AI and machine learning seriously, building small projects and learning by doing.</p>
+
+        <p>I'm open to new opportunities where product thinking meets emerging technology. If you're working on something interesting in that space, I'd love to hear about it.</p>
+
+        <p>Outside of work: I read a lot — fiction, non-fiction, anything that teaches me something or makes me see differently. I make filter coffee with more care than it strictly deserves. I listen to Carnatic classical music. I ask questions that tend to go sideways in the best possible way.</p>
       </div>
-    </div>
 
-    <div class="bio">
-      <!-- ── BIO ───────────────────────────────────────────────────────────
-           This is placeholder text. Edit these paragraphs to tell your story.
-           Write in your own voice — honest and simple works best.
-           ─────────────────────────────────────────────────────────────── -->
-      <p>I've spent the last several years building products at the intersection of technology and business — thinking hard about what people actually need, how systems behave, and what it takes to ship things that work. I'm currently exploring AI and machine learning seriously, building small projects and learning by doing.</p>
+      <div class="meta">
+        Toronto, Canada
+      </div>
 
-      <p>I'm open to new opportunities where product thinking meets emerging technology. If you're working on something interesting in that space, I'd love to hear about it.</p>
+      <div class="contact">
+        <span class="contact-label">Get in touch</span>
+        <a href="mailto:preetichakravarti@gmail.com">preetichakravarti@gmail.com</a>
+        <a href="https://www.linkedin.com/in/preetichakravarti/" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- ── CV: uncomment and add your file when ready ──
+        <a href="preeti-chakravarti-cv.pdf" target="_blank">Download CV</a>
+        ─────────────────────────────────────────────────── -->
+      </div>
 
-      <p>Outside of work: I read a lot — fiction, non-fiction, anything that teaches me something or makes me see differently. I make filter coffee with more care than it strictly deserves. I listen to Carnatic classical music. I ask questions that tend to go sideways in the best possible way.</p>
-    </div>
-
-    <div class="meta">
-      Toronto, Canada
-    </div>
-
-    <div class="contact">
-      <span class="contact-label">Get in touch</span>
-      <a href="mailto:preetichakravarti@gmail.com">preetichakravarti@gmail.com</a>
-      <a href="https://www.linkedin.com/in/preetichakravarti/" target="_blank" rel="noopener">LinkedIn</a>
-      <!-- ── CV: uncomment and add your file when ready ──
-      <a href="preeti-chakravarti-cv.pdf" target="_blank">Download CV</a>
-      ─────────────────────────────────────────────────── -->
     </div>
 
   </main>
-
-  <footer>
-    <span>Preeti Chakravarti</span>
-    <span>Toronto, Canada</span>
-  </footer>
 
 </body>
 </html>
